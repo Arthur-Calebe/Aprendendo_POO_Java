@@ -1,6 +1,6 @@
 package academy.devdojo.maratonajava.javacore.Pwrapper.test;
 
-public class wrapperTeSt01 {
+public class wrapperTest01 {
     public static void main(String[] argS) {
         byte bytep = 1;
         short Shortp = 1;
