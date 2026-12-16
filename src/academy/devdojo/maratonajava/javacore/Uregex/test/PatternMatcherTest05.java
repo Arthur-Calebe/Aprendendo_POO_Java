@@ -20,9 +20,9 @@ public class PatternMatcherTest05 {
         // $
         // . 1.3 = 123, 133, 1@3
 
-        String regex = "([a-zA-Z0-9\\._-])+@([a-zA-Z])+\\.([a-zA-Z])+";
+        String regex = "([a-zA-Z0-9\\._-])+@([a-zA-Z])+(\\.([a-zA-Z])+)+";
         // [a-z A-F] <- de a até z minúsculo e de A a F maiúsculo
-        String texto = "naruto@gmail.com, sasuke@gmail.com, sakura@mail";
+        String texto = "naruto@gmail.com, sasuke@gmail.com, sakura@mail, kakashi@gmail.com.br";
 
         Pattern pattern = Pattern.compile(regex);
         Matcher matcher = pattern.matcher(texto);
